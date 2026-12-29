@@ -6,9 +6,7 @@ description: >
   If you're missing any, create a PR or just let me know and I will add it.
   
 author: Erwin Goossen aka Navelpluisje
-email: eriwn@navelpluisje.nl
+email:
 
 minima:
   social_links:
-    twitter: navelpluisje_nl
-    github: navelpluisje
